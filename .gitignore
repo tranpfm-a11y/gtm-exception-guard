@@ -1,0 +1,7 @@
+node_modules/
+# Only the package manifest and synthetic exports belong in this repository.
+*.json
+!/package.json
+!/test/fixtures/before.json
+!/test/fixtures/removed.json
+!/test/fixtures/renamed.json

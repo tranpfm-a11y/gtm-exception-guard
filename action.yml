@@ -1,0 +1,20 @@
+name: GTM Exception Guard
+description: Detect removed blocking triggers in local Google Tag Manager exports and fail only for selected tag IDs.
+author: Nam Tran
+branding:
+  icon: shield
+  color: blue
+inputs:
+  before:
+    description: Local path to the baseline GTM container export (JSON).
+    required: true
+  after:
+    description: Local path to the proposed GTM container export (JSON).
+    required: true
+  fail_on_tag_ids:
+    description: Comma-separated tag IDs to protect. Leave empty to warn only.
+    required: false
+    default: ''
+runs:
+  using: node20
+  main: index.js

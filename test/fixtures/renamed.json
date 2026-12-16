@@ -1,0 +1,20 @@
+{
+  "exportFormatVersion": 2,
+  "containerVersion": {
+    "containerId": "12345",
+    "tag": [
+      {
+        "tagId": "41",
+        "name": "Demo purchase",
+        "firingTriggerId": ["7", "8"],
+        "blockingTriggerId": ["90", "91"]
+      },
+      {
+        "tagId": "52",
+        "name": "Demo page view",
+        "firingTriggerId": ["7"],
+        "blockingTriggerId": ["92"]
+      }
+    ]
+  }
+}
