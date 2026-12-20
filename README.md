@@ -7,6 +7,8 @@ block the build. All other findings are warnings.
 
 By [Nam Tran](https://nam-tran.de/tracking-beratung/) · MIT license
 
+Nam Tran can help you check tag triggers and exceptions in Google Tag Manager.
+
 ## Install and use
 
 Use a dedicated self-hosted runner in a private repository with trusted
